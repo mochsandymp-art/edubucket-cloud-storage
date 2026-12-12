@@ -1,0 +1,6 @@
+{
+  "name": "EduBucket Cloud Storage",
+  "description": "Aplikasi simulasi Cloud Bucket Storage institusi pendidikan dengan kontrol akses multi-peran Admin dan Pengguna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
